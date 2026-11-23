@@ -380,7 +380,7 @@ card.innerHTML = `
         if(l1) list = list.filter(p => p[5] === l1);
         if(l2) list = list.filter(p => p[6] === l2);
         
-        [...new Set(list.map(p => p[17]))].forEach(v => { if(v) s.innerHTML += `<option value="${v}">${v}</option>`; }); 
+        [...new Set(list.map(p => p[16]))].forEach(v => { if(v) s.innerHTML += `<option value="${v}">${v}</option>`; }); 
     }
     
     let timer; 
